@@ -8,8 +8,6 @@
 
 Procedural **RenderDragon / Vibrant Visuals Ocean Waves (Height 1.4), Fine Micro-Voxel Block Shatter, Melon & Pumpkin Juice Splash, Buoyant Turbulent Smoke & Dynamic Door Hinge/Slam Acoustics (`Mifjpn-Physics-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock & Pocket Edition 26.0+** (`min_engine_version: 1.26.0`).
 
-外部画像・外部音源・第三者コードを一切使用せず、Sodium や Iris なしで統合版シェーダー（Vibrant Visuals / Mifjpn-PT 系）上でそのまま動く **波高 1.4 スケールの海面うねり**、**細かいミニブロック状の破壊ステージ＆粉砕パーティクル**、**カボチャ・スイカの果汁スプラッシュ**、**上昇渦スモーク**、および **戸（ドア・トラップドア・ゲート）の動的陰影 PBR と開閉きしみ・反響効果音** を `NumPy` + `Pillow` + 標準 `wave` から自動合成するパック（MITライセンス）です。Mob の死体ラグドールおよびドロップ品の重力転がりは意図的に含めないクリーン構成になっています。
-
 ---
 
 ## Key Features / 技術仕様
