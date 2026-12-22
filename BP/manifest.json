@@ -1,0 +1,56 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Physics Behavior (Bedrock)",
+    "description": "Voxel Block Shatter, Melon/Pumpkin Pulp Splash, Door Kinetics & Explosion Plume Script API Behavior Pack (MIT)",
+    "uuid": "e9a69a85-e1bb-5bdb-a75b-c804975c5193",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "description": "Physics Behavior Data",
+      "uuid": "dcfb4169-0c0e-5e32-9365-f28001ae5d18",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "description": "Physics Event Triggers",
+      "uuid": "28f17bea-2ecc-56d6-ac3e-b282df842b61",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.19.0"
+    },
+    {
+      "uuid": "45d4fbd8-ed39-5b77-8bfd-5d4d059927fc",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

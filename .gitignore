@@ -1,5 +1,5 @@
 __pycache__/
 *.pyc
-Mifjpn-Physics-Bedrock/
+_tmp_*/
 .DS_Store
 Thumbs.db
