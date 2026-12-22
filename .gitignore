@@ -1,7 +1,5 @@
 __pycache__/
-*.py[cod]
-*.tmp
-*.log
-Thumbs.db
-Desktop.ini
+*.pyc
+Mifjpn-Physics-Bedrock/
 .DS_Store
+Thumbs.db

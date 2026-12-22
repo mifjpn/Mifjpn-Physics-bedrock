@@ -67,3 +67,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+import build_physics_addon
+build_physics_addon.build_addon()
